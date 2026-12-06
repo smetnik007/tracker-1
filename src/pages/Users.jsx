@@ -66,7 +66,7 @@ export default function Users() {
           <h1>Пользователи</h1>
           <div className="page-sub">Управление сотрудниками, ролями и доступом · {data.users.length} чел.</div>
         </div>
-        <Btn icon="plus" onClick={openCreate}>Добавить пользователя</Btn>
+        <Btn icon="plus" className="btn-cta" onClick={openCreate}>Добавить пользователя</Btn>
       </div>
 
       <div className="toolbar">

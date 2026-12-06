@@ -92,7 +92,7 @@ export default function ProjectPage({ projectId }) {
         </div>
         <div className="row wrap" style={{ gap: 8 }}>
           {canCreate && (
-            <Btn icon="plus" onClick={() => setTaskForm({ open: true, task: null })}>Создать задачу</Btn>
+            <Btn icon="plus" className="btn-cta" onClick={() => setTaskForm({ open: true, task: null })}>Создать задачу</Btn>
           )}
           {canEditProject(me, project) && (
             <Btn variant="secondary" icon="edit" onClick={() => setProjectForm(true)}>Редактировать</Btn>
@@ -118,7 +118,7 @@ export default function ProjectPage({ projectId }) {
               icon="grid"
               title="На доске пока нет задач"
               text={canCreate ? 'Создайте первую задачу, чтобы начать работу.' : 'Руководитель ещё не добавил задачи.'}
-              action={canCreate ? <Btn icon="plus" onClick={() => setTaskForm({ open: true, task: null })}>Создать задачу</Btn> : null}
+              action={canCreate ? <Btn icon="plus" className="btn-cta" onClick={() => setTaskForm({ open: true, task: null })}>Создать задачу</Btn> : null}
             />
           </div>
         ) : (

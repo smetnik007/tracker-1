@@ -1,57 +1,109 @@
 /* ============ NordFlow Tasks ============ */
 
+/* ---------- Шрифты (NordFlow Brandbook: Montserrat + Inter) ---------- */
+
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/inter-cyrillic-400-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/inter-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/inter-cyrillic-500-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/inter-latin-500-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/inter-cyrillic-600-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/inter-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/inter-cyrillic-700-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/inter-latin-700-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/montserrat-cyrillic-400-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/montserrat-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/montserrat-cyrillic-500-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/montserrat-latin-500-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/montserrat-cyrillic-600-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/montserrat-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/montserrat-cyrillic-700-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/montserrat-latin-700-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
 * { box-sizing: border-box; }
 
+/* ---------- NordFlow Brandbook 2026 ----------
+   Deep Fjord   #0B2E4F — основной: фоны, заголовки, кнопки
+   Aurora Teal  #00A9A5 — дополнительный: активные состояния
+   Glacier      #4CC9F0 — акцент: ссылки, инфоблоки
+   Northern Sun #FF7A59 — CTA, важные акценты
+   Graphite     #1B2735 — текст, тёмные подложки
+   Snow         #F4F7FA — фон, разделители, карточки
+   Пропорции 60 / 30 / 10
+--------------------------------------------- */
+
 :root {
-  --bg: #f4f6fb;
+  --brand-deep: #0b2e4f;
+  --brand-teal: #00a9a5;
+  --brand-glacier: #4cc9f0;
+  --brand-sun: #ff7a59;
+  --brand-graphite: #1b2735;
+  --brand-snow: #f4f7fa;
+
+  --bg: #f4f7fa;
   --surface: #ffffff;
-  --surface-2: #f8f9fc;
-  --surface-3: #eef1f7;
-  --border: #e3e7ef;
-  --border-strong: #cfd6e4;
-  --text: #171b26;
-  --text-dim: #5c657a;
-  --text-faint: #8b93a7;
-  --accent: #3355f3;
-  --accent-hover: #2743d6;
-  --accent-soft: #e8ecfe;
+  --surface-2: #fbfcfe;
+  --surface-3: #eef2f7;
+  --border: #e2e9f1;
+  --border-strong: #ccd7e3;
+  --text: #1b2735;
+  --text-dim: #56677a;
+  --text-faint: #8394a6;
+  --accent: #00a9a5;
+  --accent-hover: #008e8a;
+  --accent-soft: #e0f6f5;
+  --brand: #0b2e4f;
+  --brand-hover: #144069;
+  --cta: #ff7a59;
+  --cta-hover: #f26a45;
+  --cta-text: #1b2735;
+  --glacier: #4cc9f0;
   --danger: #e5484d;
   --danger-soft: #fdecec;
   --success: #1f9d55;
   --success-soft: #e5f6ec;
   --warning: #d97706;
   --warning-soft: #fdf1e0;
-  --sidebar-bg: #12162a;
-  --sidebar-text: #a9b1c9;
+  --sidebar-bg: #0b2e4f;
+  --sidebar-text: #a9c0d4;
   --sidebar-active: #ffffff;
-  --shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 4px 16px rgba(16, 24, 40, .06);
-  --shadow-lg: 0 12px 40px rgba(16, 24, 40, .18);
+  --shadow: 0 1px 2px rgba(11, 46, 79, .06), 0 4px 16px rgba(11, 46, 79, .07);
+  --shadow-lg: 0 12px 40px rgba(11, 46, 79, .18);
   --radius: 12px;
   --radius-sm: 8px;
   --sidebar-w: 244px;
   --topbar-h: 60px;
+  --font-head: 'Montserrat', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
 }
 
 [data-theme='dark'] {
-  --bg: #0e111a;
-  --surface: #161a26;
-  --surface-2: #1b2030;
-  --surface-3: #232a3d;
-  --border: #262d40;
-  --border-strong: #37405a;
-  --text: #e9ecf5;
-  --text-dim: #9aa3ba;
-  --text-faint: #6f7893;
-  --accent: #5b78ff;
-  --accent-hover: #728bff;
-  --accent-soft: #1e2748;
-  --danger: #ff6369;
-  --danger-soft: #3a1d20;
+  --bg: #071c2e;
+  --surface: #0c2539;
+  --surface-2: #10304a;
+  --surface-3: #17405f;
+  --border: #1c4666;
+  --border-strong: #2b5c81;
+  --text: #e9f2f8;
+  --text-dim: #9db4c7;
+  --text-faint: #6f8ba1;
+  --accent: #2ec6c2;
+  --accent-hover: #48d6d2;
+  --accent-soft: #0e3c40;
+  --brand: #17507e;
+  --brand-hover: #1e6699;
+  --cta: #ff7a59;
+  --cta-hover: #ff8f72;
+  --cta-text: #1b2735;
+  --glacier: #66d3f5;
+  --danger: #ff6b70;
+  --danger-soft: #3a1e22;
   --success: #3ddc84;
-  --success-soft: #14301f;
+  --success-soft: #12351f;
   --warning: #f7b955;
   --warning-soft: #33260f;
-  --sidebar-bg: #0a0d16;
+  --sidebar-bg: #061a2b;
+  --sidebar-text: #9fbcd2;
   --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 16px rgba(0, 0, 0, .3);
   --shadow-lg: 0 12px 40px rgba(0, 0, 0, .55);
 }
@@ -60,18 +112,19 @@ html, body, #root { height: 100%; }
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-family: var(--font-body);
   background: var(--bg);
   color: var(--text);
-  font-size: 14.5px;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 1.57;
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4 { margin: 0; font-weight: 650; letter-spacing: -.01em; }
-h1 { font-size: 22px; }
-h2 { font-size: 18px; }
-h3 { font-size: 15.5px; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-head); letter-spacing: -.012em; }
+h1 { font-size: 22px; font-weight: 700; }
+h2 { font-size: 18px; font-weight: 700; }
+h3 { font-size: 15.5px; font-weight: 600; }
+h4 { font-weight: 600; }
 p { margin: 0; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -87,6 +140,7 @@ a:hover { text-decoration: underline; }
   padding: 9px 15px;
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
+  font-family: inherit;
   font-size: 14px;
   font-weight: 550;
   cursor: pointer;
@@ -97,8 +151,12 @@ a:hover { text-decoration: underline; }
 }
 .btn:active { transform: translateY(1px); }
 .btn:disabled { opacity: .55; cursor: not-allowed; }
-.btn-primary { background: var(--accent); color: #fff; }
-.btn-primary:hover:not(:disabled) { background: var(--accent-hover); }
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: var(--brand-hover); }
+[data-theme='dark'] .btn-primary { border-color: rgba(255, 255, 255, .16); }
+/* Northern Sun — главный CTA (брендбук, «10% акцентов») */
+.btn-cta { background: var(--cta); color: var(--cta-text); }
+.btn-cta:hover:not(:disabled) { background: var(--cta-hover); }
 .btn-secondary { background: var(--surface); border-color: var(--border); }
 .btn-secondary:hover:not(:disabled) { background: var(--surface-2); border-color: var(--border-strong); }
 .btn-ghost { background: transparent; color: var(--text-dim); }
@@ -118,6 +176,7 @@ a:hover { text-decoration: underline; }
   border: none;
   background: transparent;
   color: var(--text-dim);
+  font-family: inherit;
   cursor: pointer;
   transition: background .15s, color .15s;
 }
@@ -175,11 +234,11 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
 
 .pill-status { border: 1px solid transparent; }
 .st-backlog { background: var(--surface-3); color: var(--text-dim); }
-.st-planned { background: #eef0ff; color: #5566d8; }
+.st-planned { background: #e4f4fd; color: #1277a6; }
 .st-in_progress { background: var(--accent-soft); color: var(--accent); }
 .st-review { background: var(--warning-soft); color: var(--warning); }
 .st-done { background: var(--success-soft); color: var(--success); }
-[data-theme='dark'] .st-planned { background: #242a48; color: #9aa7ff; }
+[data-theme='dark'] .st-planned { background: #0f3247; color: #7fd8f5; }
 
 .ps-planned { background: var(--surface-3); color: var(--text-dim); }
 .ps-active { background: var(--success-soft); color: var(--success); }
@@ -206,7 +265,7 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
   color: var(--text-dim);
   font-size: 12.5px;
 }
-.tag-x { border: none; background: none; color: var(--text-faint); cursor: pointer; font-size: 14px; line-height: 1; padding: 0; }
+.tag-x { border: none; background: none; color: var(--text-faint); cursor: pointer; font-family: inherit; font-size: 14px; line-height: 1; padding: 0; }
 .tag-x:hover { color: var(--danger); }
 
 /* ---------- Аватар ---------- */
@@ -270,31 +329,40 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
   flex-direction: column;
   z-index: 60;
   transition: transform .22s ease;
+  overflow: hidden;
 }
+/* фирменная текстура «волна» из брендбука */
+.sidebar::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('/logo/pattern-bg.jpg') center / cover no-repeat;
+  opacity: .15;
+  pointer-events: none;
+}
+.sidebar > * { position: relative; z-index: 1; }
 .sidebar-brand {
   display: flex;
   align-items: center;
   gap: 10px;
   padding: 18px 20px 14px;
   color: #fff;
+  font-family: var(--font-head);
   font-weight: 700;
-  font-size: 16.5px;
+  font-size: 16px;
   letter-spacing: -.02em;
 }
 .brand-logo {
   width: 32px;
   height: 32px;
-  border-radius: 9px;
-  background: linear-gradient(135deg, #4b6bff, #7a4bff);
-  display: grid;
-  place-items: center;
-  color: #fff;
-  font-weight: 800;
-  font-size: 15px;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
   flex: none;
 }
+.brand-name-sub { color: var(--brand-glacier); font-weight: 600; }
 .sidebar-nav { padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; flex: 1; overflow-y: auto; }
-.nav-label { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: #666f8d; padding: 14px 12px 6px; }
+.nav-label { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: #7e97ae; padding: 14px 12px 6px; }
 .nav-item {
   display: flex;
   align-items: center;
@@ -312,7 +380,7 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
   transition: background .15s, color .15s;
 }
 .nav-item:hover { background: rgba(255, 255, 255, .07); color: #fff; }
-.nav-item.active { background: rgba(91, 120, 255, .22); color: #fff; font-weight: 600; }
+.nav-item.active { background: rgba(0, 169, 165, .26); color: #fff; font-weight: 600; }
 .nav-badge {
   margin-left: auto;
   background: var(--danger);
@@ -330,7 +398,7 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
 .sidebar-user { display: flex; align-items: center; gap: 10px; }
 .sidebar-user .avatar { border-color: rgba(255, 255, 255, .2); }
 .sidebar-user-name { color: #fff; font-weight: 600; font-size: 14px; line-height: 1.2; }
-.sidebar-user-role { font-size: 12px; color: #7d86a5; }
+.sidebar-user-role { font-size: 12px; color: #93a9be; }
 .sidebar-logout {
   margin-top: 10px;
   width: 100%;
@@ -363,7 +431,8 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
   z-index: 40;
 }
 .hamburger { display: none; }
-.topbar-title { font-weight: 650; font-size: 16px; display: none; }
+.topbar-logo { display: none; width: 30px; height: 30px; border-radius: 7px; object-fit: cover; flex: none; }
+.topbar-title { font-family: var(--font-head); font-weight: 700; font-size: 16px; display: none; letter-spacing: -.01em; }
 
 .search-wrap { position: relative; flex: 1; max-width: 460px; }
 .search-input {
@@ -477,7 +546,7 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
 .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 20px; }
 .stat-card { padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; position: relative; overflow: hidden; }
 .stat-ico { position: absolute; right: 14px; top: 14px; color: var(--text-faint); opacity: .7; }
-.stat-value { font-size: 28px; font-weight: 750; letter-spacing: -.02em; line-height: 1.1; }
+.stat-value { font-family: var(--font-head); font-size: 28px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
 .stat-label { font-size: 13px; color: var(--text-dim); }
 .stat-card.danger .stat-value { color: var(--danger); }
 .stat-card.accent .stat-value { color: var(--accent); }
@@ -513,7 +582,7 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
 .project-meta { display: flex; align-items: center; gap: 14px; font-size: 13px; color: var(--text-dim); flex-wrap: wrap; }
 .project-meta .row { gap: 6px; }
 .progress-track { height: 6px; background: var(--surface-3); border-radius: 999px; overflow: hidden; }
-.progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), #7a4bff); border-radius: 999px; transition: width .3s; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--glacier)); border-radius: 999px; transition: width .3s; }
 
 /* ---------- Таблицы / списки задач ---------- */
 
@@ -780,22 +849,22 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
 }
 .login-hero {
   background:
-    radial-gradient(1000px 500px at 10% 10%, rgba(122, 75, 255, .55), transparent 60%),
-    radial-gradient(800px 500px at 90% 80%, rgba(51, 85, 243, .65), transparent 60%),
-    linear-gradient(150deg, #101536, #1a1f4d 60%, #10142f);
+    linear-gradient(165deg, rgba(11, 46, 79, .90) 0%, rgba(11, 46, 79, .52) 46%, rgba(3, 33, 51, .94) 100%),
+    url('/logo/cover-hero.jpg') center / cover no-repeat,
+    var(--brand-deep);
   color: #fff;
   padding: 56px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
-.login-hero h2 { font-size: 30px; line-height: 1.3; letter-spacing: -.02em; }
+.login-hero h2 { font-family: var(--font-head); font-size: 30px; font-weight: 700; line-height: 1.3; letter-spacing: -.02em; }
 .login-hero ul { list-style: none; padding: 0; margin: 26px 0 0; display: flex; flex-direction: column; gap: 13px; }
-.login-hero li { display: flex; gap: 11px; align-items: center; color: #c6cdf0; font-size: 14.5px; }
-.login-check { width: 24px; height: 24px; border-radius: 50%; background: rgba(255, 255, 255, .14); display: grid; place-items: center; flex: none; color: #93a6ff; }
+.login-hero li { display: flex; gap: 11px; align-items: center; color: #cfe3ee; font-size: 14.5px; }
+.login-check { width: 24px; height: 24px; border-radius: 50%; background: rgba(255, 255, 255, .16); display: grid; place-items: center; flex: none; color: var(--brand-glacier); }
 .login-form-side { display: flex; align-items: center; justify-content: center; padding: 32px 24px; background: var(--bg); }
 .login-card { width: 100%; max-width: 400px; }
-.login-brand { display: flex; align-items: center; gap: 11px; font-weight: 750; font-size: 19px; margin-bottom: 28px; letter-spacing: -.02em; }
+.login-brand { display: flex; align-items: center; gap: 11px; font-family: var(--font-head); font-weight: 700; font-size: 19px; margin-bottom: 28px; letter-spacing: -.02em; }
 .login-card h1 { font-size: 23px; margin-bottom: 6px; }
 .login-card .lead { color: var(--text-dim); margin-bottom: 24px; font-size: 14px; }
 .login-fields { display: flex; flex-direction: column; gap: 14px; }
@@ -840,6 +909,7 @@ textarea.input { resize: vertical; min-height: 90px; line-height: 1.55; }
   .main { margin-left: 0; }
   .hamburger { display: inline-flex; }
   .topbar { padding: 0 14px; gap: 8px; }
+  .topbar-logo { display: block; }
   .topbar-title { display: block; }
   .content { padding: 16px 14px 30px; }
   .login-page { grid-template-columns: 1fr; }

@@ -32,7 +32,7 @@ export default function Projects() {
           <div className="page-sub">{visible.length} проект(ов) доступно вам</div>
         </div>
         {me.role === 'admin' && (
-          <Btn icon="plus" onClick={() => setCreating(true)}>Создать проект</Btn>
+          <Btn icon="plus" className="btn-cta" onClick={() => setCreating(true)}>Создать проект</Btn>
         )}
       </div>
 

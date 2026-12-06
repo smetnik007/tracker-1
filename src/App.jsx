@@ -246,8 +246,10 @@ function Sidebar({ open, onClose }) {
       <div className={`sidebar-backdrop ${open ? 'show' : ''}`} onClick={onClose} />
       <aside className={`sidebar ${open ? 'open' : ''}`}>
         <div className="sidebar-brand">
-          <span className="brand-logo">N</span>
-          NordFlow Tasks
+          <img className="brand-logo" src="/logo/mark-icon.png" alt="" width="32" height="32" />
+          <span>
+            NordFlow <span className="brand-name-sub">Tasks</span>
+          </span>
         </div>
         <nav className="sidebar-nav">
           <div className="nav-label">Работа</div>
@@ -353,6 +355,7 @@ export default function App() {
       <div className="main">
         <header className="topbar">
           <IconButton name="menu" title="Меню" className="hamburger" onClick={() => setMenuOpen(true)} />
+          <img className="topbar-logo" src="/logo/mark-main.png" alt="" width="30" height="30" />
           <span className="topbar-title">{PAGE_TITLES[route.page] || 'NordFlow Tasks'}</span>
           <GlobalSearch />
           <div className="spacer" />

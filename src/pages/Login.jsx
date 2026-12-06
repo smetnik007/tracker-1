@@ -31,8 +31,8 @@ export default function Login() {
     <div className="login-page">
       <section className="login-hero">
         <div className="row" style={{ gap: 11 }}>
-          <span className="brand-logo">N</span>
-          <b style={{ fontSize: 18 }}>NordFlow Tasks</b>
+          <img className="brand-logo" src="/logo/mark-icon.png" alt="" width="32" height="32" />
+          <b style={{ fontSize: 18, fontFamily: 'var(--font-head)' }}>NordFlow Tasks</b>
         </div>
         <div>
           <h2>Все задачи компании —<br />в одном понятном трекере</h2>
@@ -44,7 +44,7 @@ export default function Login() {
             <li><span className="login-check"><Icon name="check" size={13} /></span> Работает на компьютере, планшете и смартфоне</li>
           </ul>
         </div>
-        <div style={{ color: '#8f98c4', fontSize: 13 }}>
+        <div style={{ color: '#a9c0d4', fontSize: 13 }}>
           © {new Date().getFullYear()} NordFlow · разработка цифровых продуктов и автоматизация бизнеса
         </div>
       </section>
@@ -52,7 +52,7 @@ export default function Login() {
       <section className="login-form-side">
         <div className="login-card">
           <div className="login-brand">
-            <span className="brand-logo">N</span>
+            <img className="brand-logo" src="/logo/mark-main.png" alt="" width="32" height="32" />
             NordFlow Tasks
           </div>
           <h1>Вход в систему</h1>
@@ -92,7 +92,7 @@ export default function Login() {
                 />
               </div>
             </Field>
-            <Btn type="submit" variant="primary" className="btn-block" disabled={!email || !password}>
+            <Btn type="submit" variant="primary" className="btn-cta btn-block" disabled={!email || !password}>
               Войти
             </Btn>
           </form>
